@@ -2,460 +2,599 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Nishizumi Maho | Project Hub</title>
-    <link rel="stylesheet" href="styles.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Nishizumi Maho: tools for iRacing, PSVR2 and lyrics</title>
+    <meta
+      name="description"
+      content="Free tools for iRacing, PSVR2 and MOZA wheelbases, plus a lyrics syncer and a subtitle maker for Japanese. Twenty repositories, lined up as Kuromorimine's twenty tanks."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://nishizumi-maho.github.io/Nishizumi-Home/" />
+    <meta property="og:title" content="Nishizumi Maho" />
+    <meta property="og:description" content="Free tools for iRacing, PSVR2 and MOZA wheelbases, plus lyrics and subtitles." />
+    <meta property="og:image" content="https://nishizumi-maho.github.io/Nishizumi-Home/img/share.jpg" />
+    <meta property="og:image:alt" content="Poster of Tiger 212 in front of a black forest, with the name Nishizumi Maho." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#7f161d" />
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap"
       rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Bevan&family=Courier+Prime:wght@400;700&family=Vollkorn:ital,wght@0,400;0,600;1,400&display=swap"
     />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@800&display=swap&text=0123456789"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Kaisei+Tokumin:wght@800&display=swap&text=%E9%BB%92%E6%A3%AE%E5%B3%B0%E8%A5%BF%E4%BD%8F%E6%B5%81%E5%8F%82%E5%8A%A0%E8%BB%8A%E8%BC%8C%E4%B8%80%E8%A6%A7%E7%AC%AC%E4%BA%8C%E4%B8%89%E5%9B%9B%E5%B0%8F%E9%9A%8A%E7%99%BD%E6%97%97%E6%9C%AC%E9%83%A8"
+    />
+    <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <div class="page">
-      <header class="hero">
-        <div class="hero__badge">
-          <span>Nishizumi Style</span>
-        </div>
-        <div class="hero__content">
-          <div class="hero__mark" aria-hidden="true">
-            <div class="hero__logo">
-              <svg viewBox="0 0 160 160" role="img" aria-label="Iron Cross">
-                <path
-                  d="M60 12H100V44H132V84H100V116H60V84H28V44H60Z"
-                  fill="#0f1115"
-                  stroke="#f5f5f5"
-                  stroke-width="6"
-                  stroke-linejoin="round"
-                />
-                <path
-                  d="M68 28H92V54H118V78H92V104H68V78H42V54H68Z"
-                  fill="#1a1d23"
-                  stroke="#d6d6d6"
-                  stroke-width="3"
-                  stroke-linejoin="round"
-                />
-              </svg>
-            </div>
-          </div>
-          <div>
-            <p class="hero__title">Nishizumi Maho</p>
-            <h1 class="hero__headline">Nishizumi Project Hangar</h1>
-            <p class="hero__subtitle">
-              Central command for a sim-racing arsenal — assembled with the discipline and
-              precision of the Nishizumi style. Every tool here is built to keep a stint sharp and
-              a driver focused on the win.
-            </p>
-            <div class="hero__actions">
-              <a class="btn btn--primary" href="#featured">Flagship Tools</a>
-              <a class="btn btn--ghost" href="#hardware">PSVR2 &amp; Hardware</a>
-              <a class="btn btn--ghost" href="#translations">Translations</a>
-            </div>
-          </div>
-        </div>
-      </header>
+    <a class="skip" href="#list">Skip to the projects</a>
 
-      <section class="persona" aria-label="About the Nishizumi style">
-        <div class="persona__crest" aria-hidden="true">
-          <svg viewBox="0 0 96 96" role="img" aria-label="Black Forest peak crest">
-            <circle cx="48" cy="48" r="45" fill="#0c1210" stroke="#86c3a3" stroke-width="2" />
-            <path
-              d="M12 68 L33 33 L45 51 L59 29 L84 68 Z"
-              fill="none"
-              stroke="#86c3a3"
-              stroke-width="2.5"
-              stroke-linejoin="round"
-            />
-            <path
-              d="M48 20 L39 39 L44 39 L35 55 L61 55 L52 39 L57 39 Z"
-              fill="#0c1210"
-              stroke="#cfe4da"
-              stroke-width="2"
-              stroke-linejoin="round"
-            />
-            <rect x="46" y="55" width="4" height="9" fill="#cfe4da" />
-            <line x1="18" y1="74" x2="78" y2="74" stroke="#86c3a3" stroke-width="2" opacity="0.55" />
-          </svg>
-        </div>
-        <div class="persona__body">
-          <h2>The Nishizumi Style</h2>
-          <p>
-            This hangar takes its name and bearing from <strong>Maho Nishizumi</strong> — the
-            composed, exacting commander of <strong>Kuromorimine Girls Academy</strong> in
-            <em>Girls und Panzer</em>. The tools here are built the way she leads a Panzer line:
-            disciplined, deliberate, and pointed squarely at the objective. No wasted motion, no
-            guesswork left on the table — just clean instrumentation for drivers who take the sim
-            seriously.
-          </p>
-          <p class="persona__note">
-            Unofficial fan homage. <em>Girls und Panzer</em>, its characters and emblems are © their
-            respective owners; this site is not affiliated with or endorsed by them.
-          </p>
+    <header class="poster">
+      <picture>
+        <source media="(max-width: 760px)" srcset="img/hero-tall.webp" width="1080" height="1500" />
+        <img
+          src="img/hero.webp"
+          srcset="img/hero-1600.webp 1600w, img/hero.webp 2560w"
+          sizes="100vw"
+          width="2560"
+          height="1180"
+          fetchpriority="high"
+          alt="Poster: Tiger 212 with a red flag on its aerial, in front of more tanks, a black forest and a mountain."
+        />
+      </picture>
+      <nav aria-label="Projects">
+        <a href="#iracing">iRacing</a>
+        <a href="#vr">VR and wheel</a>
+        <a href="#words">Lyrics and subtitles</a>
+        <a href="#forks">Forks</a>
+        <a href="#out">Retired</a>
+        <a href="https://github.com/nishizumi-maho">GitHub</a>
+      </nav>
+      <div class="title">
+        <h1><span>Nishizumi</span> <span>Maho</span></h1>
+        <p>
+          Free tools for iRacing, PSVR2 and MOZA wheelbases, plus a lyrics syncer and a subtitle
+          maker for Japanese.
+        </p>
+      </div>
+    </header>
+
+    <main>
+      <!-- The printed list. Each stamp jumps to its project further down. -->
+      <section class="sheet" id="list" aria-labelledby="list-title">
+        <header>
+          <img src="img/emblem.svg" width="96" height="96" alt="" />
+          <h2 id="list-title">Vehicle list</h2>
+          <p class="jp" lang="ja" aria-hidden="true">参加車輌一覧</p>
+          <p class="date">As of 22 December 2026</p>
+        </header>
+        <div class="groups">
+          <section class="g8" aria-labelledby="l1">
+            <h3 id="l1">1st platoon <span>iRacing</span></h3>
+            <ul>
+              <li><a href="#control"><b>211</b><img src="img/list/tiger2.webp" width="706" height="272" alt="" /><span>Dominant Control</span></a></li>
+              <li><a href="#paints"><b>212</b><img src="img/list/tiger1-flag.webp" width="602" height="272" alt="" /><span>Paints</span></a></li>
+              <li><a href="#tools"><b>213</b><img src="img/list/tiger2.webp" width="706" height="272" alt="" /><span>Tools</span></a></li>
+              <li><a href="#sr"><b>214</b><img src="img/list/panther.webp" width="600" height="272" alt="" /><span>SR</span></a></li>
+              <li><a href="#sync"><b>215</b><img src="img/list/panther.webp" width="600" height="272" alt="" /><span>Setups Sync</span></a></li>
+              <li><a href="#share"><b>216</b><img src="img/list/panther.webp" width="600" height="272" alt="" /><span>Share</span></a></li>
+              <li><a href="#profiles"><b>217</b><img src="img/list/panther.webp" width="600" height="272" alt="" /><span>Profiles</span></a></li>
+              <li><a href="#calculator"><b>218</b><img src="img/list/lang.webp" width="586" height="272" alt="" /><span>Fair Share</span></a></li>
+            </ul>
+          </section>
+          <section class="g1" aria-labelledby="l0">
+            <h3 id="l0">HQ <span>This page</span></h3>
+            <ul>
+              <li><a href="#home"><b>201</b><img src="img/list/panzer3.webp" width="446" height="272" alt="" /><span>Nishizumi Home</span></a></li>
+            </ul>
+          </section>
+          <section class="g3" aria-labelledby="l2">
+            <h3 id="l2">2nd platoon <span>VR and wheel</span></h3>
+            <ul>
+              <li><a href="#haptics"><b>221</b><img src="img/list/jagdtiger.webp" width="728" height="272" alt="" /><span>PSVR2 Haptics</span></a></li>
+              <li><a href="#autolaunch"><b>222</b><img src="img/list/panther.webp" width="600" height="272" alt="" /><span>PSVR2 AutoLaunch</span></a></li>
+              <li><a href="#pitlink"><b>223</b><img src="img/list/panther.webp" width="600" height="272" alt="" /><span>PitLink</span></a></li>
+            </ul>
+          </section>
+          <section class="g2" aria-labelledby="l3">
+            <h3 id="l3">3rd platoon <span>Lyrics and subtitles</span></h3>
+            <ul>
+              <li><a href="#lyricloom"><b>231</b><img src="img/list/maus.webp" width="692" height="272" alt="" /><span>LyricLoom</span></a></li>
+              <li><a href="#translations"><b>232</b><img src="img/list/jagdpanther.webp" width="682" height="272" alt="" /><span>Translations</span></a></li>
+            </ul>
+          </section>
+          <section class="g2" aria-labelledby="l4">
+            <h3 id="l4">4th platoon <span>Forks</span></h3>
+            <ul>
+              <li><a href="#mvr"><b>241</b><img src="img/list/elefant.webp" width="560" height="272" alt="" /><span>AMD MVR Adapter</span></a></li>
+              <li><a href="#season"><b>242</b><img src="img/list/lang.webp" width="586" height="272" alt="" /><span>AiSeasonCreator</span></a></li>
+            </ul>
+          </section>
+          <section class="g4" aria-labelledby="l5">
+            <h3 id="l5">Retired <span>Knocked out</span></h3>
+            <ul>
+              <li><a href="#ibt"><b>251</b><img src="img/list/lang-out.webp" width="586" height="272" alt="" /><span>IBT</span></a></li>
+              <li><a href="#minitools"><b>252</b><img src="img/list/lang-out.webp" width="586" height="272" alt="" /><span>Mini-Tools</span></a></li>
+              <li><a href="#irefinedx"><b>253</b><img src="img/list/lang-out.webp" width="586" height="272" alt="" /><span>iRefinedX</span></a></li>
+              <li><a href="#irefinedweb"><b>254</b><img src="img/list/lang-out.webp" width="586" height="272" alt="" /><span>iRefinedWEB</span></a></li>
+            </ul>
+          </section>
+          <div class="note">
+            <p>
+              In the anime <cite>Girls und Panzer</cite>, schools fight matches with Second World War
+              tanks. Kuromorimine took twenty to the final against Oarai. I have twenty public
+              repositories, so each one got a tank from that line-up.
+            </p>
+            <p>
+              The numbers are read like German turret numbers: company, platoon, tank. 212 is the Tiger of
+              Maho Nishizumi, Kuromorimine's commander. It's also the flag tank: if it's knocked out, the
+              match is lost.
+            </p>
+          </div>
         </div>
       </section>
 
-      <main>
-        <section id="featured" class="section">
-          <div class="section__header">
-            <h2>Flagship Tools</h2>
-            <p>The two that earn their place at the front of the column.</p>
-          </div>
-          <div class="featured-grid">
-            <article class="card card--featured">
-              <div class="card__header">
-                <span class="tag tag--iracing">iRacing</span>
-                <h3>Nishizumi-Paints</h3>
-              </div>
-              <span class="app-status app-status--flagship">★ Flagship</span>
-              <p>
-                A desktop companion for iRacing and Trading Paints that watches your live session,
-                downloads each driver's matching paint, and installs it into your local iRacing
-                folder — with a public showroom fallback, RandomPool seeding, AI workflows, and
-                auto-refresh so custom liveries show up in-game with zero manual steps.
-              </p>
-              <div class="card__links">
-                <a href="https://github.com/nishizumi-maho/Nishizumi-Paints" target="_blank" rel="noreferrer">
-                  View on GitHub
-                </a>
-              </div>
-            </article>
-            <article class="card card--featured">
-              <div class="card__header">
-                <span class="tag tag--iracing">iRacing</span>
-                <h3>Nishizumi-Control</h3>
-              </div>
-              <span class="app-status app-status--flagship">★ Flagship</span>
-              <p>
-                A hotkey-assisted control manager for in-car adjustments — brake bias, TC, ABS and
-                more — with multi-device inputs, an on-screen HUD overlay, saved presets, and
-                optional speech/voice control. The fastest way to change the car without taking your
-                hands off the wheel.
-              </p>
-              <div class="card__links">
-                <a href="https://github.com/nishizumi-maho/Nishizumi-Control" target="_blank" rel="noreferrer">
-                  View on GitHub
-                </a>
-              </div>
-            </article>
-          </div>
-        </section>
+      <section id="iracing" aria-labelledby="h1p">
+        <header class="bar">
+          <h2 id="h1p">iRacing</h2>
+          <p class="jp" lang="ja" aria-hidden="true">第一小隊</p>
+        </header>
 
-        <section id="insim" class="section">
-          <div class="section__header">
-            <h2>In-Sim Tools &amp; Overlays</h2>
-            <p>Utilities and live overlays that ride along with your session.</p>
+        <article class="flagtank" id="paints">
+          <p class="giant">212</p>
+          <div class="text">
+            <p class="type">Tiger I, flag tank</p>
+            <h3>Nishizumi Paints</h3>
+            <p>
+              Downloads everyone's Trading Paints liveries while you're in an iRacing session: cars,
+              helmets and suits. Drivers who don't have one can get a random paint instead of
+              iRacing's default.
+            </p>
+            <p>
+              Since 7.5 you can also paint the AI drivers in Career Mode, and they keep that paint for
+              the rest of the career. Another tab gets any Trading Paints member's car paints without
+              joining a session.
+            </p>
+            <p class="data">v7.5.1, 12 Dec 2026. Windows 10 and 11.</p>
+            <p class="links">
+              <a class="get" href="https://github.com/nishizumi-maho/Nishizumi-Paints/releases/latest">Download<span class="vh"> Nishizumi Paints</span></a>
+              <a href="https://github.com/nishizumi-maho/Nishizumi-Paints/blob/main/docs/wiki/Home.md">Manual</a>
+              <a href="https://github.com/nishizumi-maho/Nishizumi-Paints">Source<span class="vh"> of Nishizumi Paints</span></a>
+            </p>
           </div>
-          <div class="card-grid">
-            <article class="card card--stable">
-              <div class="card__header">
-                <span class="tag tag--iracing">iRacing</span>
-                <h3>Nishizumi-Tools</h3>
-              </div>
-              <span class="app-status app-status--stable">Stable release</span>
-              <p>
-                A growing collection of apps and overlays for iRacing, bundled into one toolkit.
-              </p>
-              <div class="card__links">
-                <a href="https://github.com/nishizumi-maho/Nishizumi-Tools" target="_blank" rel="noreferrer">
-                  View on GitHub
-                </a>
-              </div>
-            </article>
-            <article class="card card--stable">
-              <div class="card__header">
-                <span class="tag tag--iracing">iRacing</span>
-                <h3>Nishizumi-Profiles</h3>
-              </div>
-              <span class="app-status app-status--stable">Stable release</span>
-              <p>
-                A desktop app that manages renderer profiles by current combo (car, track, series,
-                or grouped modes), saving and applying the right INI behavior for Monitor, OpenXR,
-                or OpenVR from live session data.
-              </p>
-              <div class="card__links">
-                <a href="https://github.com/nishizumi-maho/Nishizumi-Profiles" target="_blank" rel="noreferrer">
-                  View on GitHub
-                </a>
-              </div>
-            </article>
-            <article class="card">
-              <div class="card__header">
-                <span class="tag tag--iracing">iRacing</span>
-                <h3>Nishizumi-IBT</h3>
-              </div>
-              <span class="app-status app-status--archived">Archived — no longer updated</span>
-              <p>
-                An experimental Tkinter overlay that compares your live telemetry to a reference lap
-                extracted from a local .ibt file, showing throttle/brake/speed traces and cue points
-                to benchmark your driving.
-              </p>
-              <div class="card__links">
-                <a href="https://github.com/nishizumi-maho/Nishizumi-IBT" target="_blank" rel="noreferrer">
-                  View on GitHub
-                </a>
-              </div>
-            </article>
-            <article class="card">
-              <div class="card__header">
-                <span class="tag tag--iracing">iRacing</span>
-                <h3>Nishizumi-Mini-Tools</h3>
-              </div>
-              <span class="app-status app-status--archived">Archived — no longer updated</span>
-              <p>
-                A small bundle of pit helpers — Fuel Helper (fuel/autofuel warnings and pit timing)
-                and Turbo Pit (UI/CLI for pit-command broadcasts with toggles and auto-clear).
-              </p>
-              <div class="card__links">
-                <a href="https://github.com/nishizumi-maho/Nishizumi-Mini-Tools" target="_blank" rel="noreferrer">
-                  View on GitHub
-                </a>
-              </div>
-            </article>
-          </div>
-        </section>
+          <img src="img/tanks/212.webp" width="1840" height="800" loading="lazy" alt="Side view of Tiger 212 with a red flag on its aerial." />
+        </article>
 
-        <section id="ratings" class="section">
-          <div class="section__header">
-            <h2>Calculators &amp; Ratings</h2>
-            <p>Know the numbers before and during the race.</p>
+        <article class="row" id="control">
+          <p class="num">211</p>
+          <div class="text">
+            <h3>Dominant Control</h3>
+            <p>
+              Sets brake bias, traction control, ABS and other in-car adjustments to saved values from
+              one key or wheel button, with presets per car and per track. Version 13 also has fuel,
+              tire wear, traction, Safety Rating, pit, caution and fair share tools inside. It won't
+              work if vJoy is installed.
+            </p>
+            <p>
+              It's meant for accessibility, learning and private practice, so check iRacing's rules
+              before you race with it.
+            </p>
+            <p class="data">v13.0.0, 9 Sep 2026. Windows 10 and 11.</p>
+            <p class="links">
+              <a class="get" href="https://github.com/nishizumi-maho/Nishizumi-Control/releases/latest">Download<span class="vh"> Dominant Control</span></a>
+              <a href="https://github.com/nishizumi-maho/Nishizumi-Control">Source<span class="vh"> of Dominant Control</span></a>
+            </p>
           </div>
-          <div class="card-grid">
-            <article class="card card--stable">
-              <div class="card__header">
-                <span class="tag tag--iracing">iRacing</span>
-                <span class="tag tag--web">Web</span>
-                <h3>Nishizumi-SR</h3>
-              </div>
-              <span class="app-status app-status--stable">Stable release</span>
-              <p>
-                A live Safety Rating estimator — a transparent desktop overlay plus a companion web
-                calculator that share the exact same formula. It shows your Estimated SR gain/loss
-                during a session, built on a CPI→SR mapping reconstructed from iRacing's own official
-                data (MAE ~0.007 SR).
-              </p>
-              <div class="card__links">
-                <a href="https://nishizumi-maho.github.io/Nishizumi-SR/" target="_blank" rel="noreferrer">
-                  Live calculator ↗
-                </a>
-                <a href="https://github.com/nishizumi-maho/Nishizumi-SR" target="_blank" rel="noreferrer">
-                  View on GitHub
-                </a>
-              </div>
-            </article>
-            <article class="card card--stable">
-              <div class="card__header">
-                <span class="tag tag--iracing">iRacing</span>
-                <span class="tag tag--web">Web</span>
-                <h3>Nishizumi-Calculator</h3>
-              </div>
-              <span class="app-status app-status--stable">Stable release</span>
-              <p>
-                “Drive Fair Share Calculator” — a multilingual static web calculator for team events
-                that computes equal and minimum fair-share laps per driver and estimates time per
-                driver from average lap time.
-              </p>
-              <div class="card__links">
-                <a href="https://github.com/nishizumi-maho/Nishizumi-Calculator" target="_blank" rel="noreferrer">
-                  View on GitHub
-                </a>
-              </div>
-            </article>
-          </div>
-        </section>
+          <figure>
+            <img src="img/tanks/211.webp" width="1120" height="500" loading="lazy" alt="" />
+            <figcaption>Tiger II</figcaption>
+          </figure>
+        </article>
 
-        <section id="hardware" class="section">
-          <div class="section__header">
-            <h2>Hardware &amp; VR</h2>
-            <p>Bridging iRacing to the metal — force-feedback bases and PlayStation VR2.</p>
+        <article class="row" id="tools">
+          <p class="num">213</p>
+          <div class="text">
+            <h3>Nishizumi Tools</h3>
+            <p>
+              One exe with five small windows for iRacing: fuel use, pit stop timing, tire wear, grip
+              coaching and a caution counter. There's nothing to install. iRacing has to run windowed
+              or borderless for them to show on top.
+            </p>
+            <p class="data">v9, 1 Sep 2026. Windows.</p>
+            <p class="links">
+              <a class="get" href="https://github.com/nishizumi-maho/Nishizumi-Tools/releases/latest">Download<span class="vh"> Nishizumi Tools</span></a>
+              <a href="https://github.com/nishizumi-maho/Nishizumi-Tools">Source<span class="vh"> of Nishizumi Tools</span></a>
+            </p>
           </div>
-          <div class="card-grid">
-            <article class="card card--stable">
-              <div class="card__header">
-                <span class="tag tag--iracing">iRacing</span>
-                <span class="tag tag--moza">MOZA</span>
-                <h3>Nishizumi-PitLink</h3>
-              </div>
-              <span class="app-status app-status--stable">Stable release</span>
-              <p>
-                A Windows tray app that bridges iRacing's detected car (and optionally track) to the
-                matching MOZA Pit House Motor preset. It's a connector, not an FFB editor — presets
-                are read fresh from Pit House's own folder and pushed through the official MOZA SDK,
-                so Pit House stays the single source of truth.
-              </p>
-              <div class="card__links">
-                <a href="https://github.com/nishizumi-maho/Nishizumi-PitLink" target="_blank" rel="noreferrer">
-                  View on GitHub
-                </a>
-              </div>
-            </article>
-            <article class="card card--stable">
-              <div class="card__header">
-                <span class="tag tag--iracing">iRacing</span>
-                <span class="tag tag--psvr2">PSVR2</span>
-                <h3>Nishizumi-PSVR2-iRacing-Haptics</h3>
-              </div>
-              <span class="app-status app-status--stable">Stable release</span>
-              <p>
-                A Windows companion app that turns iRacing telemetry into PlayStation VR2 headset
-                rumble through the PSVR2 Toolkit C API. Fully independent — it never bundles,
-                patches, or jailbreaks the Toolkit — with comfort calibration and self-contained
-                builds.
-              </p>
-              <div class="card__links">
-                <a href="https://github.com/nishizumi-maho/Nishizumi-PSVR2-iRacing-Haptics" target="_blank" rel="noreferrer">
-                  View on GitHub
-                </a>
-              </div>
-            </article>
-            <article class="card card--stable">
-              <div class="card__header">
-                <span class="tag tag--psvr2">PSVR2</span>
-                <h3>Nishizumi-PSVR2-Ignition</h3>
-              </div>
-              <span class="app-status app-status--stable">Stable release</span>
-              <p>
-                A Windows tray app that watches for your PSVR2 headset to wake over USB, then
-                auto-runs vr2jb and launches SteamVR — no manual click. It keeps both vr2jb and
-                itself updated in the background, so putting the headset on is all it takes.
-              </p>
-              <div class="card__links">
-                <a href="https://github.com/nishizumi-maho/Nishizumi-PSVR2-Ignition" target="_blank" rel="noreferrer">
-                  View on GitHub
-                </a>
-              </div>
-            </article>
-          </div>
-        </section>
+          <figure>
+            <img src="img/tanks/213.webp" width="1120" height="500" loading="lazy" alt="" />
+            <figcaption>Tiger II</figcaption>
+          </figure>
+        </article>
 
-        <section id="setups" class="section">
-          <div class="section__header">
-            <h2>Setups &amp; Sharing</h2>
-            <p>Keep your garage organized and your team in sync.</p>
+        <article class="row" id="sr">
+          <p class="num">214</p>
+          <div class="text">
+            <h3>Nishizumi SR</h3>
+            <p>
+              Estimates how much Safety Rating you're gaining or losing while you drive. The web
+              calculator does the same sum before the race: pick license, track and length, then move
+              the incident slider. iRacing doesn't publish its formula, so this one is rebuilt from
+              iRacing's own results. Tested on results it wasn't built from, it was off by 0.033 SR on
+              average.
+            </p>
+            <p class="data">v1.1.0, 10 Aug 2026. Overlay for Windows, calculator in any browser.</p>
+            <p class="links">
+              <a class="get" href="https://nishizumi-maho.github.io/Nishizumi-SR/">Open the calculator<span class="vh"> of Nishizumi SR</span></a>
+              <a href="https://github.com/nishizumi-maho/Nishizumi-SR/releases/latest">Get the overlay</a>
+              <a href="https://github.com/nishizumi-maho/Nishizumi-SR">Source<span class="vh"> of Nishizumi SR</span></a>
+            </p>
           </div>
-          <div class="card-grid">
-            <article class="card card--stable">
-              <div class="card__header">
-                <span class="tag tag--iracing">iRacing</span>
-                <h3>Nishizumi-Sync</h3>
-              </div>
-              <span class="app-status app-status--stable">Stable release</span>
-              <p>
-                A setups organizer/sync tool that copies and synchronizes iRacing setup files — GUI,
-                profiles, import modes (archives/folders), smart car detection/mapping, bidirectional
-                sync, and dry-run support.
-              </p>
-              <div class="card__links">
-                <a href="https://github.com/nishizumi-maho/Nishizumi-Sync" target="_blank" rel="noreferrer">
-                  View on GitHub
-                </a>
-              </div>
-            </article>
-            <article class="card card--stable">
-              <div class="card__header">
-                <span class="tag tag--iracing">iRacing</span>
-                <span class="tag tag--tor">Tor</span>
-                <h3>Nishizumi-Share</h3>
-              </div>
-              <span class="app-status app-status--stable">Stable release</span>
-              <p>
-                An experimental, privacy-focused setup/file sharing system using Tor hidden services
-                (.onion) for anonymous team sharing — avoiding IP exposure, with optional rate
-                limiting and scanning.
-              </p>
-              <div class="card__links">
-                <a href="https://github.com/nishizumi-maho/Nishizumi-Share" target="_blank" rel="noreferrer">
-                  View on GitHub
-                </a>
-              </div>
-            </article>
-          </div>
-        </section>
+          <figure>
+            <img src="img/tanks/214.webp" width="1120" height="500" loading="lazy" alt="" />
+            <figcaption>Panther G</figcaption>
+          </figure>
+        </article>
 
-        <section id="ui" class="section">
-          <div class="section__header">
-            <h2>iRacing UI Enhancements</h2>
-            <p>Quality-of-life layers for the official iRacing interface.</p>
+        <article class="row" id="sync">
+          <p class="num">215</p>
+          <div class="text">
+            <h3>Nishizumi Setups Sync</h3>
+            <p>
+              Unpacks the setups you get from a supplier into the right iRacing car folders, then
+              mirrors the ones you choose into the folder you share with your team. It matches the
+              supplier's folder names to cars and asks when it doesn't know one.
+            </p>
+            <p class="warn">
+              By default it also deletes setups in the shared folder that aren't in yours. Do a dry run
+              first, or turn that off.
+            </p>
+            <p class="data">v3.0.0, 19 Aug 2026. Windows and Linux.</p>
+            <p class="links">
+              <a class="get" href="https://github.com/nishizumi-maho/Nishizumi-Sync/releases/latest">Download<span class="vh"> Nishizumi Setups Sync</span></a>
+              <a href="https://github.com/nishizumi-maho/Nishizumi-Sync">Source<span class="vh"> of Nishizumi Setups Sync</span></a>
+            </p>
           </div>
-          <div class="card-grid">
-            <article class="card">
-              <div class="card__header">
-                <span class="tag tag--iracing">iRacing</span>
-                <span class="tag tag--web">Web</span>
-                <h3>iRefinedWEB</h3>
-              </div>
-              <span class="app-status app-status--takedown">Taken down by iRacing</span>
-              <p>
-                A browser-first helper extension for the iRacing members-ng site — register/withdraw
-                helpers, queue automation for future sessions, and hosted/league session
-                import/export quality-of-life tools. Taken down by iRacing; preserved here for
-                reference.
-              </p>
-              <div class="card__links">
-                <a href="https://github.com/nishizumi-maho/irefinedWEB" target="_blank" rel="noreferrer">
-                  View on GitHub
-                </a>
-              </div>
-            </article>
-            <article class="card">
-              <div class="card__header">
-                <span class="tag tag--iracing">iRacing</span>
-                <h3>iRefinedX</h3>
-              </div>
-              <span class="app-status app-status--takedown">Taken down by iRacing</span>
-              <p>
-                A Windows launcher that booted the real local iRacing UI and injected the iRefinedX
-                enhancement layer — queue tools, a full-width Intelligence Center dashboard, and
-                session sharing/export. Taken down by iRacing; preserved here for reference.
-              </p>
-              <div class="card__links">
-                <a href="https://github.com/nishizumi-maho/iRefinedX" target="_blank" rel="noreferrer">
-                  View on GitHub
-                </a>
-              </div>
-            </article>
-          </div>
-        </section>
+          <figure>
+            <img src="img/tanks/215.webp" width="1120" height="500" loading="lazy" alt="" />
+            <figcaption>Panther G</figcaption>
+          </figure>
+        </article>
 
-        <section id="translations" class="section">
-          <div class="section__header">
-            <h2>Translation Projects</h2>
-            <p>Bringing clear communication to the community.</p>
+        <article class="row" id="share">
+          <p class="num">216</p>
+          <div class="text">
+            <h3>Nishizumi Share</h3>
+            <p>
+              Shares a folder of setups between teammates over Tor, with no server in the middle and
+              nobody seeing anyone's IP address. You send them one .onion address, and the app checks
+              every 30 seconds for files that are new or have changed size. A teammate's version can
+              replace yours, so save your own edits under a new name. Anyone with the address can list
+              the folder unless you set an access token.
+            </p>
+            <p class="data">v3.0.0, 19 Aug 2026. Windows, Tor included.</p>
+            <p class="links">
+              <a class="get" href="https://github.com/nishizumi-maho/Nishizumi-Share/releases/latest">Download<span class="vh"> Nishizumi Share</span></a>
+              <a href="https://github.com/nishizumi-maho/Nishizumi-Share">Source<span class="vh"> of Nishizumi Share</span></a>
+            </p>
           </div>
-          <div class="card-grid">
-            <article class="card card--stable">
-              <div class="card__header">
-                <span class="tag tag--jp">日本語</span>
-                <h3>Nishizumi-Translations (jp2subs)</h3>
-              </div>
-              <span class="app-status app-status--stable">Stable release</span>
-              <p>
-                A Windows-friendly CLI/GUI pipeline that turns Japanese audio/video into transcripts
-                and subtitles (SRT/VTT/ASS), using faster-whisper for ASR, optional romanization, and
-                ffmpeg for mux/burn; translation is no longer bundled (bring your own translator/LLM).
-              </p>
-              <div class="card__links">
-                <a
-                  href="https://github.com/nishizumi-maho/Nishizumi-Translations"
-                  target="_blank"
-                  rel="noreferrer"
-                >
-                  View on GitHub
-                </a>
-              </div>
-            </article>
-          </div>
-        </section>
-      </main>
+          <figure>
+            <img src="img/tanks/216.webp" width="1120" height="500" loading="lazy" alt="" />
+            <figcaption>Panther G</figcaption>
+          </figure>
+        </article>
 
-      <footer class="footer">
-        <p class="footer__motto">Nishizumi style — discipline, precision, victory.</p>
-        <p>Built for GitHub Pages • Central command for clear, purpose-driven workflows.</p>
-        <p class="footer__note">
-          An unofficial fan homage to <em>Girls und Panzer</em>. All referenced characters, names,
-          and emblems belong to their respective rights holders.
+        <article class="row" id="profiles">
+          <p class="num">217</p>
+          <div class="text">
+            <h3>Nishizumi Profiles</h3>
+            <p>
+              Remembers your iRacing graphics settings per car, track or series, for monitor, OpenXR
+              and OpenVR, and puts the right ones back when you switch. If the loaded settings don't
+              match the saved profile, it closes the sim after five seconds so it can apply them.
+            </p>
+            <p class="data">v4, 31 Mar 2026. Windows.</p>
+            <p class="links">
+              <a class="get" href="https://github.com/nishizumi-maho/Nishizumi-Profiles/releases/latest">Download<span class="vh"> Nishizumi Profiles</span></a>
+              <a href="https://github.com/nishizumi-maho/Nishizumi-Profiles">Source<span class="vh"> of Nishizumi Profiles</span></a>
+            </p>
+          </div>
+          <figure>
+            <img src="img/tanks/217.webp" width="1120" height="500" loading="lazy" alt="" />
+            <figcaption>Panther G</figcaption>
+          </figure>
+        </article>
+
+        <article class="row" id="calculator">
+          <p class="num">218</p>
+          <div class="text">
+            <h3>Drive Fair Share Calculator</h3>
+            <p>
+              Works out the minimum laps each driver has to do in an iRacing team event: a quarter of an
+              equal split, rounded up. If you don't know the lap count, it estimates it from race time
+              and average lap. In English, Portuguese, German, French and Spanish.
+            </p>
+            <p class="data">v1.0.0, 9 Jan 2026. Any browser.</p>
+            <p class="links">
+              <a class="get" href="https://nishizumi-maho.github.io/Nishizumi-Calculator/">Open the calculator<span class="vh"> for fair share</span></a>
+              <a href="https://github.com/nishizumi-maho/Nishizumi-Calculator">Source<span class="vh"> of the fair share calculator</span></a>
+            </p>
+          </div>
+          <figure>
+            <img src="img/tanks/218.webp" width="1120" height="500" loading="lazy" alt="" />
+            <figcaption>Jagdpanzer IV/70</figcaption>
+          </figure>
+        </article>
+      </section>
+
+      <section id="vr" aria-labelledby="h2p">
+        <header class="bar">
+          <h2 id="h2p">VR and wheel</h2>
+          <p class="jp" lang="ja" aria-hidden="true">第二小隊</p>
+        </header>
+
+        <article class="row" id="haptics">
+          <p class="num">221</p>
+          <div class="text">
+            <h3>Nishizumi PSVR2 iRacing Haptics</h3>
+            <p>
+              Makes the PlayStation VR2 headset rumble when you hit something, land hard, drop a wheel
+              or hit a curb hard. Profiles can switch by car and track, and you can write your own
+              triggers from telemetry.
+            </p>
+            <p class="warn">
+              Headset rumble needs PSVR2 Toolkit and a jailbroken headset. Jailbreaking can permanently
+              disable it.
+            </p>
+            <p class="data">v2.0.1, 22 Nov 2026. Windows 10 and 11.</p>
+            <p class="links">
+              <a class="get" href="https://github.com/nishizumi-maho/Nishizumi-PSVR2-iRacing-Haptics/releases/latest">Download<span class="vh"> PSVR2 iRacing Haptics</span></a>
+              <a href="https://github.com/nishizumi-maho/Nishizumi-PSVR2-iRacing-Haptics">Source<span class="vh"> of PSVR2 iRacing Haptics</span></a>
+            </p>
+          </div>
+          <figure>
+            <img src="img/tanks/221.webp" width="1120" height="500" loading="lazy" alt="" />
+            <figcaption>Jagdtiger</figcaption>
+          </figure>
+        </article>
+
+        <article class="row" id="autolaunch">
+          <p class="num">222</p>
+          <div class="text">
+            <h3>PSVR2 AutoLaunch and Jailbreak, NOT Ignition</h3>
+            <p>
+              For a PSVR2 you have already jailbroken. The jailbreak is lost every time the headset
+              restarts, so this sits in the tray, runs vr2jb when the headset turns on, then starts
+              SteamVR. It merges
+              <a href="https://github.com/The-Graze/PSVR2-SteamVR-AutoLaunch">The-Graze's AutoLaunch</a>
+              and <a href="https://github.com/ControllerEater/psvr2tk-jb-starter">ControllerEater's starter</a>.
+            </p>
+            <p class="warn">The first firmware jailbreak is still yours to do by hand, and it can brick the headset.</p>
+            <p class="data">v0.2.0, 9 Aug 2026. Windows, .NET 8. Noncommercial license.</p>
+            <p class="links">
+              <a class="get" href="https://github.com/nishizumi-maho/PSVR2-AutoLaunch-and-Jailbreak-NOT-Ignition/releases/latest">Download<span class="vh"> PSVR2 AutoLaunch</span></a>
+              <a href="https://github.com/nishizumi-maho/PSVR2-AutoLaunch-and-Jailbreak-NOT-Ignition">Source<span class="vh"> of PSVR2 AutoLaunch</span></a>
+            </p>
+          </div>
+          <figure>
+            <img src="img/tanks/222.webp" width="1120" height="500" loading="lazy" alt="" />
+            <figcaption>Panther G</figcaption>
+          </figure>
+        </article>
+
+        <article class="row" id="pitlink">
+          <p class="num">223</p>
+          <div class="text">
+            <h3>Nishizumi PitLink</h3>
+            <p>
+              Applies the force feedback settings of the MOZA Pit House preset you picked for the car
+              you're driving in iRacing, or for that car on one particular track. Equalizer, road
+              sensitivity and soft-limit settings stay as they were. You keep tuning in Pit House, which
+              has to stay open.
+            </p>
+            <p class="data">v1.0.0, 9 Aug 2026. Windows 10 and 11, MOZA wheelbase, .NET 8.</p>
+            <p class="links">
+              <a class="get" href="https://github.com/nishizumi-maho/Nishizumi-PitLink/releases/latest">Download<span class="vh"> Nishizumi PitLink</span></a>
+              <a href="https://github.com/nishizumi-maho/Nishizumi-PitLink">Source<span class="vh"> of Nishizumi PitLink</span></a>
+            </p>
+          </div>
+          <figure>
+            <img src="img/tanks/223.webp" width="1120" height="500" loading="lazy" alt="" />
+            <figcaption>Panther G</figcaption>
+          </figure>
+        </article>
+      </section>
+
+      <section id="words" aria-labelledby="h3p">
+        <header class="bar">
+          <h2 id="h3p">Lyrics and subtitles</h2>
+          <p class="jp" lang="ja" aria-hidden="true">第三小隊</p>
+        </header>
+
+        <article class="row" id="lyricloom">
+          <p class="num">231</p>
+          <div class="text">
+            <h3>LyricLoom</h3>
+            <p>
+              Finds the official lyrics for songs you own, works out when each word is sung, and saves a
+              synced .lrc next to the file. It has a full-screen karaoke window, and it ships with Starry
+              Karaoke, a plugin for MusicBee.
+            </p>
+            <p>
+              The suggested models are about another 5 GB on top of the app, which is how it got the
+              Maus.
+            </p>
+            <p class="data">v2.3.0, 13 Dec 2026. Windows and Linux.</p>
+            <p class="links">
+              <a class="get" href="https://github.com/nishizumi-maho/lyricloom/releases/latest">Download<span class="vh"> LyricLoom</span></a>
+              <a href="https://github.com/nishizumi-maho/lyricloom">Source<span class="vh"> of LyricLoom</span></a>
+            </p>
+          </div>
+          <figure>
+            <img src="img/tanks/231.webp" width="1120" height="500" loading="lazy" alt="" />
+            <figcaption>Maus</figcaption>
+          </figure>
+        </article>
+
+        <article class="row" id="translations">
+          <p class="num">232</p>
+          <div class="text">
+            <h3>Nishizumi Translations</h3>
+            <p>
+              Turns Japanese audio or video into SRT, VTT or ASS subtitles, with a romaji track if you
+              want one. It can translate them offline, with DeepL, or through any OpenAI-compatible
+              server, then embed them in the video or burn them in.
+            </p>
+            <p class="data">v2.3.0, 18 Aug 2026. Windows installer, other systems from source.</p>
+            <p class="links">
+              <a class="get" href="https://github.com/nishizumi-maho/Nishizumi-Translations/releases/latest">Download<span class="vh"> Nishizumi Translations</span></a>
+              <a href="https://github.com/nishizumi-maho/Nishizumi-Translations">Source<span class="vh"> of Nishizumi Translations</span></a>
+            </p>
+          </div>
+          <figure>
+            <img src="img/tanks/232.webp" width="1120" height="500" loading="lazy" alt="" />
+            <figcaption>Jagdpanther</figcaption>
+          </figure>
+        </article>
+      </section>
+
+      <section id="forks" aria-labelledby="h4p">
+        <header class="bar">
+          <h2 id="h4p">Forks</h2>
+          <p class="jp" lang="ja" aria-hidden="true">第四小隊</p>
+        </header>
+
+        <article class="row" id="mvr">
+          <p class="num">241</p>
+          <div class="text">
+            <h3>AMD MVR Adapter</h3>
+            <p>
+              Matthieu Bucchianeri's mod that lets AMD cards use iRacing's Nvidia-only modes for VR and
+              triple screens. I wrote the triple-screen part, which is in his 1.0.0 release, so download
+              it from his page. My fork is only where I worked on it.
+            </p>
+            <p class="data">Upstream 1.0.0, 27 Nov 2026. AMD cards.</p>
+            <p class="links">
+              <a class="get" href="https://github.com/mbucchia/AMD-MVR-Adapter/releases/latest">Download from mbucchia</a>
+              <a href="https://github.com/mbucchia/AMD-MVR-Adapter/pull/2">My pull request</a>
+              <a href="https://github.com/nishizumi-maho/AMD-MVR-Adapter">Fork<span class="vh"> of AMD MVR Adapter</span></a>
+            </p>
+          </div>
+          <figure>
+            <img src="img/tanks/241.webp" width="1120" height="500" loading="lazy" alt="" />
+            <figcaption>Elefant</figcaption>
+          </figure>
+        </article>
+
+        <article class="row" id="season">
+          <p class="num">242</p>
+          <div class="text">
+            <h3>AiSeasonCreator REDUX</h3>
+            <p>
+              Builds iRacing AI seasons that copy the official series: tracks, cars, race lengths and
+              weather forecasts. Anything iRacing's AI can't use is skipped. It continues
+              <a href="https://github.com/Supersagee/AiSeasonCreator">Supersagee's AiSeasonCreator</a>,
+              which is no longer updated for new seasons. This version downloads the current one itself
+              once you sign in to iRacing inside the app.
+            </p>
+            <p class="data">v26.0.5, 12 Oct 2026. Windows 10 and 11.</p>
+            <p class="links">
+              <a class="get" href="https://github.com/nishizumi-maho/AiSeasonCreatorREDUX/releases/latest">Download<span class="vh"> AiSeasonCreator REDUX</span></a>
+              <a href="https://github.com/nishizumi-maho/AiSeasonCreatorREDUX">Source<span class="vh"> of AiSeasonCreator REDUX</span></a>
+            </p>
+          </div>
+          <figure>
+            <img src="img/tanks/242.webp" width="1120" height="500" loading="lazy" alt="" />
+            <figcaption>Jagdpanzer IV/70</figcaption>
+          </figure>
+        </article>
+      </section>
+
+      <section class="out" id="out" aria-labelledby="h5p">
+        <header class="bar">
+          <h2 id="h5p">Retired</h2>
+          <p class="jp" lang="ja" aria-hidden="true">白旗</p>
+        </header>
+        <p class="lead">
+          In <cite>Girls und Panzer</cite>, a knocked-out tank puts up a white flag. I don't update these
+          four anymore.
         </p>
-      </footer>
-    </div>
+        <div class="wrecks">
+          <article id="ibt">
+            <img src="img/tanks/251.webp" width="760" height="341" loading="lazy" alt="" />
+            <h3><span class="num">251</span> Nishizumi IBT</h3>
+            <p>
+              Showed your throttle, brake and speed next to a reference lap from an .ibt file. You can
+              still download the last version.
+            </p>
+            <p class="links">
+              <a href="https://github.com/nishizumi-maho/Nishizumi-IBT/releases/latest">v1.2.0, Jan 2026</a>
+              <a href="https://github.com/nishizumi-maho/Nishizumi-IBT">Source<span class="vh"> of Nishizumi IBT</span></a>
+            </p>
+          </article>
+          <article id="minitools">
+            <img src="img/tanks/252.webp" width="760" height="341" loading="lazy" alt="" />
+            <h3><span class="num">252</span> Nishizumi Mini-Tools</h3>
+            <p>
+              Two pit helpers: one warned you about fuel, the other cleared tire changes and the
+              windshield with one button.
+            </p>
+            <p class="links">
+              <a href="https://github.com/nishizumi-maho/Nishizumi-Mini-Tools/releases/latest">v1.0, Jan 2026</a>
+              <a href="https://github.com/nishizumi-maho/Nishizumi-Mini-Tools">Source<span class="vh"> of Nishizumi Mini-Tools</span></a>
+            </p>
+          </article>
+          <article id="irefinedx">
+            <img src="img/tanks/253.webp" width="760" height="341" loading="lazy" alt="" />
+            <h3><span class="num">253</span> iRefinedX</h3>
+            <p>
+              Opened iRacing's own desktop UI with race queuing and a stats panel added, partly built on
+              <a href="https://github.com/jason-murray/irefined">Jason Murray's iRefined</a>. Taken down
+              by iRacing.
+            </p>
+            <p class="links">
+              <a href="https://github.com/nishizumi-maho/iRefinedX">Source only<span class="vh">, iRefinedX</span></a>
+            </p>
+          </article>
+          <article id="irefinedweb">
+            <img src="img/tanks/254.webp" width="760" height="341" loading="lazy" alt="" />
+            <h3><span class="num">254</span> iRefinedWEB</h3>
+            <p>
+              The same idea as a browser extension for iRacing's member site, also adapted from iRefined.
+              It's archived, with no
+              downloads left.
+            </p>
+            <p class="links">
+              <a href="https://github.com/nishizumi-maho/irefinedWEB">Source only<span class="vh">, iRefinedWEB</span></a>
+            </p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer id="home">
+      <img class="scout" src="img/tanks/201.webp" width="760" height="350" loading="lazy" alt="" />
+      <div>
+        <p class="num">201</p>
+        <p>
+          This page.
+          <a href="https://github.com/nishizumi-maho/Nishizumi-Home">Source</a> and
+          <a href="https://github.com/nishizumi-maho">everything else</a> on GitHub. For bugs, use the
+          Issues tab of that project, if it has one.
+        </p>
+        <p class="small">
+          Unofficial fan page. <cite>Girls und Panzer</cite>, Maho Nishizumi and Kuromorimine belong to
+          their rights holders. Not affiliated with iRacing, Trading Paints, Sony, MOZA or AMD.
+        </p>
+      </div>
+      <img class="crest" src="img/emblem.svg" width="150" height="150" alt="Iron cross with the characters for Nishizumi style" />
+    </footer>
   </body>
 </html>
